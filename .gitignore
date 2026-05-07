@@ -12,3 +12,5 @@ Logs/
 
 # Environment specific
 appsettings.Development.json
+
+appsettings.Production.json
